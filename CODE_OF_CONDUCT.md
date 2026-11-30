@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/o2j2jdKOJ7mIGYaAQ">
+  <a href="https://share.google/laPdqMB7OBiBVYHSm">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-1565C0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=64B5F6" alt="Open the Guide" />
   </a>
 </div>
@@ -209,7 +209,7 @@ Open the control panel and start automating.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/o2j2jdKOJ7mIGYaAQ">
+  <a href="https://share.google/laPdqMB7OBiBVYHSm">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-1565C0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=64B5F6" alt="Start the Guide" />
   </a>
 </div>
@@ -330,7 +330,7 @@ Use responsibly within Meta's automation policy.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/o2j2jdKOJ7mIGYaAQ">
+  <a href="https://share.google/laPdqMB7OBiBVYHSm">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-1565C0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=64B5F6" alt="Open the Guide" />
   </a>
 </div>
